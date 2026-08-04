@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>mblocks_yt</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(180deg,#120000,#1f0000,#000);
+    color:white;
+    text-align:center;
+}
+
+.banner{
+    height:250px;
+    background:url("https://images.unsplash.com/photo-1627856013091-fed6e4e30025?q=80&w=1600") center/cover;
+}
+
+.profile{
+    margin-top:-70px;
+}
+
+.profile img{
+    width:140px;
+    height:140px;
+    border-radius:20px;
+    border:4px solid #ff2a2a;
+    box-shadow:0 0 25px red;
+}
+
+h1{
+    margin-top:15px;
+    font-size:2rem;
+}
+
+.bio{
+    color:#ccc;
+    margin-bottom:25px;
+}
+
+.links{
+    width:90%;
+    max-width:500px;
+    margin:auto;
+}
+
+.btn{
+    display:block;
+    text-decoration:none;
+    color:white;
+    background:#a00000;
+    padding:18px;
+    margin:15px 0;
+    border-radius:15px;
+    font-size:1.1rem;
+    transition:0.3s;
+    box-shadow:0 0 15px rgba(255,0,0,.4);
+}
+
+.btn:hover{
+    transform:scale(1.05);
+    background:#d40000;
+}
+
+.footer{
+    margin-top:40px;
+    color:#888;
+    padding-bottom:30px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="banner"></div>
+
+<div class="profile">
+    <img src="skin.png" alt="Minecraft Skin">
+    <h1>mblocks_yt</h1>
+    <p class="bio">Minecraft Content Creator</p>
+</div>
+
+<div class="links">
+
+<a class="btn" href="http://www.youtube.com/@mmblocks1" target="_blank">
+🎥 YouTube
+</a>
+
+<a class="btn" href="https://www.twitch.tv/mmblox1" target="_blank">
+🟣 Twitch
+</a>
+
+<a class="btn" href="https://www.tiktok.com/@mmblocks1" target="_blank">
+🎵 TikTok
+</a>
+
+<a class="btn" href="#">
+💬 Discord: mmblox0972
+</a>
+
+</div>
+
+<div class="footer">
+© mblocks_yt
+</div>
+
+</body>
+</html>
